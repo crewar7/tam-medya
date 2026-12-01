@@ -1,0 +1,12 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TamSeninle · TikTok bağlantısı</title>
+<style>body{font-family:system-ui,sans-serif;background:#f2ebdd;color:#1f1b15;display:grid;place-items:center;min-height:100vh;margin:0}
+.k{background:#fff;padding:28px;border-radius:16px;max-width:560px;box-shadow:0 10px 30px rgba(0,0,0,.1)}
+code{display:block;word-break:break-all;background:#f4f1e6;padding:12px;border-radius:8px;margin:12px 0}
+button{background:#0f5132;color:#fff;border:0;padding:10px 18px;border-radius:10px;font-weight:700;cursor:pointer}</style></head>
+<body><div class="k"><h2>TikTok bağlantısı</h2><p id="m">Bekleniyor…</p><code id="c"></code>
+<button onclick="navigator.clipboard.writeText(location.href);this.textContent='Kopyalandı ✓'">Bağlantıyı kopyala</button>
+<p style="font-size:13px;color:#6e675b">Bu sayfa sadece TamSeninle otomasyonunun TikTok'a bağlanması içindir. Kodu kimseyle paylaşma; kurulum betiği panodan kendisi alır.</p></div>
+<script>const q=new URLSearchParams(location.search);
+document.getElementById('m').textContent=q.get('code')?'Onay alındı. Aşağıdaki düğmeye bas, sonra kurulum penceresine dön.':(q.get('error')?'Hata: '+q.get('error_description'):'Bu sayfa TikTok girişinden sonra açılır.');
+document.getElementById('c').textContent=q.get('code')?'Kod alındı ('+q.get('code').length+' karakter)':'';</script></body></html>
